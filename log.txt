@@ -1,0 +1,17 @@
+
+USER CLAIM:
+My laptop screen is cracked after falling from table.
+
+AI RESPONSE:
+Object: laptop
+
+Damage: Cracked/Shattered screen
+
+Part: Screen
+
+Severity: Severe
+
+Decision: SUPPORTED
+
+Reason: The image clearly shows a laptop with extensive cracking and shattering across the entire screen, confirming the user's claim of a cracked laptop screen. The pattern of the damage is consistent with an impact, such as from a fall. The user's history indicates no previous claims and the laptop was purchased 1 year ago, which does not raise any red flags for this claim.
+----------------
